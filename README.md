@@ -44,7 +44,6 @@ https://<tu-usuario>.github.io/obsolette/
 * **[`GDD_EN.md`](file:///home/jarloyz/estudio/obsolette/GDD_EN.md):** Complete Game Design Document in **English**, formatted and optimized for international developers, Reddit, publishers, and communities.
 * **`assets/`:** Arte conceptual y capturas visuales de la atmósfera del juego:
   * `cover.jpg`: El Hokuto Workbox en una curva de montaña al atardecer con la cajuela abierta y la tetera humeante.
-  * `cockpit.jpg`: Vista en primera persona de la cabina de conducción bajo la lluvia nocturna con el retrato en el tablero.
   * `typewriter.jpg`: La cabina trasera convertida en estación creativa nocturna con la máquina de escribir mecánica de su esposa.
 
 ---
