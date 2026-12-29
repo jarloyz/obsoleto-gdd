@@ -15,7 +15,7 @@
 * **Monetization:** Premium single purchase ($10 - $15 USD), zero microtransactions or invasive DLC.
 
 ### Elevator Pitch
-Set in **contemporary Japan**, you play as Kenji (47), an administrative clerk dismissed during a corporate restructuring after 25 years of faithful service — replaced by a fresh graduate earning a third of his salary through automated digital workflows. Evicted from his Tokyo apartment and refusing to burden his adult children, Kenji sells his smartphone to buy basic rations and packs what little remains into his modest **1998 Toyota Probox**: the quintessential, unglamorous workhorse of the Japanese salaryman.
+Set in **contemporary Japan**, you play as Kenji (47), an administrative clerk dismissed during a corporate restructuring after 25 years of faithful service — replaced by a fresh graduate earning a third of his salary through automated digital workflows. Evicted from his Tokyo apartment and refusing to burden his adult children, Kenji sells his smartphone to buy basic rations and packs what little remains into his modest **early-2000s Hokuto Workbox**: the quintessential, unglamorous workhorse of the Japanese salaryman.
 
 In the back, he carries a crumpled notebook containing his son’s landline number, an old 35mm film camera (bought 15 years ago for a family road trip that work kept delaying), a paper road map bought at a gas station, and **his late wife's portable mechanical typewriter** — a woman who dreamed her whole life of being a novelist before cancer took her.
 
@@ -27,7 +27,7 @@ With her ashes in a ceramic urn and her portrait taped to the dashboard, Kenji f
 
 ### The Contemporary Reality: 25 Years of Invisible Routine
 * **The Protagonist:** Kenji (47 years old). Loyal, quiet, punctual. For a quarter of a century, he was an invisible administrative cog.
-* **The Salaryman's Real Vehicle:** A white **1998 Toyota Probox** (or *Corolla Fielder* 1.5L) with unpainted grey plastic bumpers and scuffed hubcaps. In Japan, the Probox is the national icon of corporate sacrifice: compact (4.2 meters long), indestructible, cheap to fuel, with rear seats that fold completely flat (engineered for file boxes or 20-minute power naps). It fits seamlessly into narrow rural alleys where Western vans cannot tread. It smells of canned green tea, aged A/C, and archived paperwork.
+* **The Salaryman's Real Vehicle:** A white early-2000s **Hokuto Workbox** in its standard trim — petrol engine, front-wheel drive, 4-speed automatic — with unpainted grey plastic bumpers and scuffed hubcaps. It is a fictional car, a homage to the Japanese company wagons of that era. In Japan, the white company wagon is the national icon of corporate sacrifice: compact (4.2 meters long), indestructible, cheap to fuel, with rear seats that fold completely flat (engineered for file boxes or 20-minute power naps). It fits seamlessly into narrow rural alleys where Western vans cannot tread. It smells of canned green tea, aged A/C, and archived paperwork.
 * **The Verdict of the Digital Age:** *«You know it in your gut: a fresh graduate costs a third of your salary, navigates automated tools with ease, and doesn't have tired eyes. To modern corporate algorithms, you are simply obsolete operational overhead.»*
 * **Forced Isolation:** Unable to afford Tokyo rent and refusing to burden his adult children (who struggle with their own mortgages and debts), Kenji hands over the apartment keys. He **pawns his smartphone** to buy final cartons of instant noodles, gas canisters, and water jugs. In his pocket remains only a wrinkled paper notebook with his son's landline number.
 
@@ -83,7 +83,7 @@ This game is not designed for genre purists; it is for the honest ones. For thos
 2. **The Tripartite Pacing Loop:**
    * *The Road:* Meditative, physical inertia, rain on windshield, cassette deck and FM static.
    * *The Trunk (Stall):* Fast-paced, tactile, boiling steam, QTE precision, micro-stories from night owls.
-   * *The Night:* Intimate, rhythmic, diegetic typewriter soundscapes (*clack-clack-ding*) and emotional closure.
+   * *The Night:* Intimate and quiet: the day's page on the typewriter (*clack-clack-ding*) and emotional closure.
 3. **Pure Diegesis:** Zero floating mini-maps or digital HUD clutter. Fuel is read on the analog needle; engine health in radiator hiss; money counted in cup holder coins; route navigation on a real paper map.
 
 ---
@@ -95,13 +95,13 @@ Each cycle represents a continuous 24-hour journey divided into 4 interconnected
 ```mermaid
 flowchart TD
     subgraph PHASE_1["01. MORNING (07:30 - 11:00) — Planning & Frugality"]
-        A1["Wake up in the Probox<br/>(Defrost windshield / Wash up)"] --> A2["Resource Inspection<br/>(Engine oil, coolant, fuel level)"]
+        A1["Wake up in the Workbox<br/>(Defrost windshield / Wash up)"] --> A2["Resource Inspection<br/>(Engine oil, coolant, fuel level)"]
         A2 --> A3["Paper Road Map Route Planning<br/>(Choose secondary kokudo national route)"]
         A3 --> A4["Local Grocery Run<br/>(100¥ noodles, butane canisters, fresh eggs)"]
     end
 
     subgraph PHASE_2["02. THE ROAD (11:00 - 18:30) — Driving & Contemplation"]
-        B1["Heavy Inertia Driving (60-80 km/h)<br/>(Cargo weight, windshield rain, FM radio static)"]
+        B1["Heavy Inertia Driving (50-80 km/h)<br/>(Cargo weight, windshield rain, FM radio static)"]
         B1 --> B2{"Roadside Dilemmas"}
         B2 -->|Elderly Hitchhiker| B3["Reorganize trunk cartons<br/>(Gain companionship and rural folklore)"]
         B2 -->|Lonely Highway Stall| B4["Spend scarce coins on wild mushrooms/fish<br/>(Boosts evening broth value)"]
@@ -125,8 +125,8 @@ flowchart TD
         D2 -->|Lie: 'Everything is fine'| D4["Preserves pride,<br/>deepens existential solitude"]
         D3 --> D5["Her Mechanical Typewriter"]
         D4 --> D5
-        D5 --> D6["Rhythmic Typing (clack-clack-ding)<br/>(Writing raw daily memoir with zero embellishment)"]
-        D6 --> D7["Sleep in Probox Flat Rear Bed<br/>(One step closer to Cape Sōya)"]
+        D5 --> D6["The Night's Page (clack-clack-ding)<br/>(Choosing how the day gets told)"]
+        D6 --> D7["Sleep in Workbox Flat Rear Bed<br/>(One step closer to Cape Sōya)"]
     end
 
     PHASE_1 --> PHASE_2
@@ -138,19 +138,21 @@ flowchart TD
 | Phase | In-Game Clock | Active Mechanics | Emotional Tone |
 |---|---|---|---|
 | **Morning** | 07:30 – 11:00 | Defrost windshield, review paper map, inspect oil/tire pressure, buy groceries at local stalls. | Quiet caution, frugal planning. |
-| **The Road** | 11:00 – 18:30 | Heavy inertia driving (60–80 km/h), radiator temperature control, FM radio, scenic contemplation. | Zen focus, bittersweet relief. |
+| **The Road** | 11:00 – 18:30 | Heavy inertia driving (50–80 km/h), worn steering and brakes, radiator temperature control, radio static (once it works), breakdowns, scenic contemplation. | Zen focus, bittersweet relief. |
 | **The Trunk** | 19:00 – 23:00 | Rapid ramen preparation, noodle timing, scallion cutting, earning coins, listening to stories. | Tactile urgency, human connection. |
-| **Midnight** | 23:30 – 03:00 | Typewriter rhythm minigame, battery lantern, payphone calls to son, rest to recover stamina. | Warm melancholy, quiet catharsis. |
+| **Midnight** | 23:30 – 03:00 | The night's page on the typewriter (choosing how the day is told), battery lantern, payphone calls to son, rest to recover stamina. | Warm melancholy, quiet catharsis. |
 
 ---
 
 ## 5. Detailed Systems & Mechanics
 
-### 5.1 Vehicle Physics, Cockpit & Roadside Choices (Toyota Probox)
+### 5.1 Vehicle Physics, Cockpit & Roadside Choices (Hokuto Workbox)
+* **Not a Racing Game:** The Workbox is no race car. It is a work wagon more than twenty years old, with play in the steering, worn brakes and fuel counted by the litre. It is driven at moderate speeds (50 to 80 km/h) through a 4-speed automatic. Nobody floors the accelerator or comes here to set records: doing so only burns fuel Kenji doesn't have and heats the engine.
+* **Fuel:** Analog needle with a reserve light. Running dry on the open road means paying for a costly tow or waiting for a good Samaritan (see *Stranded on the Road*, 5.6).
 * **Inertia & Weight:** Realistic weight distribution. The car struggles uphill when carrying extra noodle cartons and luggage; light tail sliding on wet mountain passes.
 * **Radiator & Temperature:** Steep mountain passes overheat the coolant. Ignoring the rising analog temperature needle causes white steam to billow from the hood, demanding emergency stops.
 * **Windshield Wipers:** Realistic wiper sweep with worn rubber leaves streaks in heavy downpours until replaced.
-* **Cassette & FM Tuner:** Manual knob tuning across 3 regional frequencies with mountain static; finding discarded cassette tapes featuring ambient lo-fi, acoustic folk, and jazz.
+* **Cassette & FM Tuner:** The radio is dead when the journey begins (see 5.6). Once repaired: manual knob tuning across 3 regional frequencies with mountain static; finding discarded cassette tapes featuring ambient lo-fi, acoustic folk, and jazz.
 * **Roadside Dilemmas & Spontaneous Curiosity:**
   * *Will you give a ride to that elderly man walking alone along the shoulder in the drizzle?* You gain his warm company and lost memories of rural Japan, but you must shift your trunk boxes onto the floor to make room.
   * *Will you stop to buy from that lonely highway stall selling wild mushrooms or dried fish?* Spending your few precious coins might jeopardize tomorrow's fuel money, but it transforms your broth into an unforgettable meal.
@@ -169,19 +171,63 @@ flowchart TD
 ### 5.3 The Typewriter Station (Writing the Unadorned Truth)
 In the rear cabin, illuminated by a battery lantern, Kenji sits before his late wife's portable typewriter and her old notebooks.
 * **No Fiction, Only the Raw Truth:** Kenji is not a novelist; he doesn't know how to craft ornate fiction or clever prose. He is just an ordinary man recounting his day-to-day: the morning chill on the steering wheel, the crunch of gravel under worn tires, the three coins dropped into his cup holder, the ache in his shoulders, and the cold silence after hanging up the payphone. **He writes without embellishment.** Since his wife is no longer here to write her book, he will fulfill her dream with the only truth he has: the living memoir of this journey.
-* **Rhythmic Typing Minigame:** Memories and impressions appear as rhythmic prompts. Pressing keys to tempo produces satisfying lead-type hammer strikes (*clack-clack-clack*).
-* **Carriage Return:** Reaching line margins triggers the mechanical chime (*ding!*), requiring an `[Enter]` carriage return (*shhh-clack*).
-* **Physical Jamming:** Missing beats causes mechanical typebars to collide and tangle; the player must manually untangle them with mouse or analog stick.
-* **Submissions:** Completed chapters can be posted via village post boxes to regional literary journals under her name.
+* **The Night's Page:**
+  * Each night Kenji writes one short page, five to eight lines, built from what actually happened that day: what he repaired, what he left broken, who he met, whether he called his son.
+  * **The first word is the choice.** Every sentence waits for its first word. The player types it and, once it is complete, the typewriter writes the rest by itself. At two or three points on the page there is more than one possible opening, each starting with a different word (*«Today…»*, *«I lied…»*, *«My dear…»*): choosing means starting to type one of them.
+  * **Three ways of telling the same day.** The openings follow three threads that run through the whole journey:
+    * *The raw one:* what happened, unadorned.
+    * *The softened one:* the same day, told the way he would tell it to his son.
+    * *The one that speaks to her:* the day told to his wife.
+  * Kenji's promise is to write the truth; whether he keeps it is up to the player. The game remembers which thread is followed each night, and the final manuscript shows it.
+  * **Kenji's voice.** While the typewriter writes, Kenji speaks the sentence under his breath and each letter lands on the paper as he says it. His tone changes with the thread chosen.
+  * Every letter produces the dry lead-type hammer strike (*clack-clack-clack*). The player may accompany the voice by tapping any key, with no score and no penalty.
+  * **Carriage Return:** Reaching the line margin triggers the mechanical chime (*ding!*), requiring an `[Enter]` carriage return (*shhh-clack*). It is the only mandatory beat.
+  * **Physical Jamming:** Fumbling the first word makes the typebars collide and tangle; the player must untangle them manually with mouse or analog stick. A jam never interrupts the voice.
+  * On a controller, the first word is picked with the stick and confirmed with a button.
+  * At the foot of the page there is one blank, optional line where the player can write, in their own words, how they feel.
+* **Where the Pages Go:**
+  * On reaching Cape Sōya, every page of the journey is gathered into a manuscript the player can keep: the book of their own crossing.
+  * Completed chapters can be posted via village post boxes to regional literary journals under her name.
 
-### 5.4 Space Management (Probox Trunk Tetris)
+### 5.4 Space Management (Workbox Trunk Tetris)
 * Flat-folding rear floor grid inventory.
 * Permanent items: wife's urn and portrait (front passenger seat), sleeping bag, typewriter case.
 * Finite space forces tradeoffs: carrying a hitchhiker or fresh produce boxes means rearranging fuel canisters or sleeping cramped.
+* The toolbox and the spare wheel take up room too (see 5.6): whatever ends up buried under the noodle cartons is not at hand when it is needed.
 
 ### 5.5 Green Payphones & 35mm Camera
 * **Green NTT Payphone:** Spending 100-yen coins to call his son’s landline with branching dialogue: confessing the truth vs. maintaining the protective lie.
 * **35mm Camera (24 Exposures):** Limited shots across the entire campaign. Photographs taken by the player are revealed during the final credits sequence at Cape Sōya.
+
+### 5.6 The Worn-Out Car: Breakdowns, Makeshift Fixes & Repairs
+Survival in OBSOLETO is realistic: no monsters, no health bars. There is a car more than twenty years old, very little money and a great many kilometres ahead. The day comes down to four verbs: buy, repair, cook and keep going.
+
+* **The Starting Point:** Kenji's Workbox is the standard trim, no extras, and it begins the journey with the ailments of its age:
+  * The door doesn't close properly.
+  * The spare wheel is flat.
+  * The heater doesn't work.
+  * The radio is dead.
+  * The steering and brakes are worn, and the driver's wiper leaves streaks.
+* **Several Ways to Fix the Same Thing:** Every fault can stay broken, be patched with a makeshift fix, or be properly repaired. The player chooses how, depending on what is in the car and what he can afford:
+
+| Fix | What it costs | How long it holds |
+|---|---|---|
+| **Tape** | Almost nothing; there is always a roll in the box. | Not long: rain and cold peel it off. |
+| **Superglue** | A few coins at any village shop. | A little longer, until vibration cracks it. |
+| **Screws** | The screws, the right tool and time. | A long time: a solid fix, if an ugly one. |
+| **New part or workshop** | Several days' worth of noodle money. | It stays repaired. |
+
+* **The Toolbox & the Compartments:** Kenji carries a toolbox holding the tape, the glue, the screws and the few tools he picks up along the way. The car also has its own places to keep things: the glovebox, the door pockets, the space under the seats. Organising the vehicle is part of the game: what stays at hand, what goes to the back, and what gets left behind because it no longer fits (see 5.4).
+* **The To-Do Notepad:** There is no quest menu. Kenji writes what still needs doing in ballpoint on a notepad: *«Fix radio»*, *«Patch for the spare»*, *«Buy tape»*. The player opens it to see what is pending, and every finished repair is crossed out by hand.
+* **The Glovebox Papers:** Kenji keeps a wad of papers that the player leafs through one at a time: unpaid bills, receipts, and the report from the roadworthiness inspection (*shaken*) the car failed, listing everything that is wrong with it. That report serves as the fault inventory: there is no status screen, it is checked sheet by sheet. The papers say what is wrong; the notepad says what Kenji intends to do about it.
+* **Her Leaflet:** Among the papers there is a three-fold tourist leaflet his wife kept for years, with the places she wanted to visit marked by hand. Together with the old road map, it is what gives the journey its destinations: each place on the leaflet is a possible detour, and Kenji decides which ones he manages to honour.
+* **The Dashboard Is the Pause:** There is no pause menu. Kenji has no phone and no money: all he has is what a basic car comes with. To check anything he has to stop, and with the car at a standstill the player has the dashboard within reach: the radio, the heater and air, the controls and the glovebox. Everything else lives in the glovebox: the map, the leaflet, the bills, the inspection report and the notepad.
+* **Modifications to Keep Going:** The stock car is not prepared to reach the north. Some stretches of the journey require adapting it before entering them: winter tyres or chains for Hokkaido's frozen highway, or a working heater for sleeping inside once it freezes.
+* **Stranded on the Road:** When the car stops far from everything, there is no *Game Over* screen. The player checks the paper map, works out how far the next station is, and decides:
+  * *Repair it on the spot* with whatever is in the toolbox, even if it is a makeshift fix that only holds until the next village.
+  * *Wait for a good Samaritan:* it may take minutes or hours, and whoever stops brings a story of their own.
+  * *Walk to the next station* if the map says it is close.
+  * *Sleep until the next day* and deal with it in daylight, at the cost of that night's sales and a cold early morning.
 
 ---
 
@@ -212,6 +258,6 @@ At sunrise, he scatters her ashes into the waves. He has kept both promises.
 | Typical Development Pitfall | Pragmatic Solution in OBSOLETO |
 |---|---|
 | Handcrafting hundreds of km in 3D | **2D Node Graph + 20 Modular 3D Road Segments** |
-| Expensive voice acting & mocap | **Diegetic text dialogues, rich foley sound, environmental storytelling** |
+| Expensive voice acting & mocap | **AI-generated voices, disclosed as such**, over text written by the author; rich foley sound and environmental storytelling do the rest |
 | High-poly character meshes | **Stylized low-poly models + illustrated 2D dialogue portraits** |
 | Complex fluid simulation | **Satisfying 2D precision timing & QTE cooking minigames** |

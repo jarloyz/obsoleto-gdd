@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OBSOLETO — Game Design Document & Systems Architecture</title>
-  <meta name="description" content="Official Game Design Document (GDD) for OBSOLETO: a contemplative driving, slice-of-life survival game about a laid-off Japanese salaryman living in his Toyota Probox station wagon.">
+  <meta name="description" content="Official Game Design Document (GDD) for OBSOLETO: a contemplative driving, slice-of-life survival game about a laid-off Japanese salaryman living in his Hokuto Workbox station wagon.">
   <meta name="theme-color" content="#090c10">
 
   <!-- Open Graph -->
   <meta property="og:title" content="OBSOLETO — Game Design Document">
-  <meta property="og:description" content="You are 47 years old, driving an austere 1998 Toyota Probox with instant noodles in the trunk, your late wife's ashes on the passenger seat, and her analog typewriter in the rear bed.">
+  <meta property="og:description" content="You are 47 years old, driving an austere early-2000s Hokuto Workbox with instant noodles in the trunk, your late wife's ashes on the passenger seat, and her analog typewriter in the rear bed.">
   <meta property="og:type" content="website">
 
   <!-- Google Fonts -->
@@ -69,6 +69,7 @@
           <li><a href="#pillars"><span>03.</span> Core Design Pillars</a></li>
           <li><a href="#daily-loop"><span>04.</span> The Daily 24h Loop</a></li>
           <li><a href="#driving-mechanics"><span>05.</span> Driving & Cockpit</a></li>
+          <li><a href="#breakdown-mechanics"><span>05b.</span> Breakdowns & Fixes</a></li>
           <li><a href="#trunk-mechanics"><span>06.</span> The Noodle Stall</a></li>
           <li><a href="#typewriter-mechanics"><span>07.</span> Typewriter & Memory</a></li>
           <li><a href="#inventory-management"><span>08.</span> Trunk Inventory Tetris</a></li>
@@ -94,7 +95,7 @@
       <section id="hero" class="hero-header doc-section">
         <div class="blueprint-card" style="margin: 0; border: none; border-radius: 0; background: transparent;">
           <div class="blueprint-header">
-            <span class="blueprint-id">FIG 01 // TOYOTA PROBOX NCP51V (1998) — DIEGETIC VEHICLE & MOBILE HOME</span>
+            <span class="blueprint-id">FIG 01 // HOKUTO WORKBOX (EARLY 2000s) — DIEGETIC VEHICLE & MOBILE HOME</span>
             <span class="badge badge-amber">CENTRAL ASSET // SALARYMAN CULTURE</span>
           </div>
           
@@ -102,7 +103,7 @@
             <span class="hero-tag">Game Design Document (GDD)</span>
             <h1 class="hero-title" style="margin-bottom: 0.75rem;">OBSOLETO <span style="font-size: 1.5rem; color: var(--text-dim); font-family: var(--font-sans);">時代遅れ</span></h1>
             <p class="hero-subtitle">
-              «You are 47 years old, driving an austere 1998 Toyota Probox with instant noodles in the trunk, your late wife's ashes on the passenger seat, and her analog typewriter in the rear bed.»
+              «You are 47 years old, driving an austere early-2000s Hokuto Workbox with instant noodles in the trunk, your late wife's ashes on the passenger seat, and her analog typewriter in the rear bed.»
             </p>
 
             <!-- Central Drama: The Vacations That Never Arrived -->
@@ -176,11 +177,11 @@
           <div class="blueprint-specs-grid">
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Chassis</span>
-              <span class="blueprint-spec-val">Toyota Probox (NCP51V) 1998</span>
+              <span class="blueprint-spec-val">Hokuto Workbox (fictional car, early 2000s)</span>
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Engine</span>
-              <span class="blueprint-spec-val">1NZ-FE 1.5L DOHC (4 Cylinders)</span>
+              <span class="blueprint-spec-val">1.5L DOHC petrol (4 Cylinders)</span>
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Flat Cargo Length</span>
@@ -188,7 +189,7 @@
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Transmission</span>
-              <span class="blueprint-spec-val">5-Speed Manual (Heavy Inertia Physics)</span>
+              <span class="blueprint-spec-val">4-Speed Automatic (Standard Trim)</span>
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Fuel Tank</span>
@@ -207,14 +208,14 @@
         <span class="section-tag">Chapter 01</span>
         <h2 class="section-heading">High Concept & Executive Summary</h2>
         <p class="lead-text">
-          <strong>OBSOLETO</strong> is a contemplative narrative survival experience exploring routine, quiet dignity, and late redemption: the journey of an evicted salaryman living in his Toyota Probox station wagon, keeping his stove burning in the open trunk to fund a long-promised pilgrimage to Cape Sōya and typing out the novel his deceased wife never got to write.
+          <strong>OBSOLETO</strong> is a contemplative narrative survival experience exploring routine, quiet dignity, and late redemption: the journey of an evicted salaryman living in his Hokuto Workbox station wagon, keeping his stove burning in the open trunk to fund a long-promised pilgrimage to Cape Sōya and typing out the novel his deceased wife never got to write.
         </p>
 
         <div class="grid-3">
           <div class="feature-card">
             <span class="card-icon">🚗</span>
             <h3 class="card-title">The Salaryman's Wagon</h3>
-            <p>A 1998 Toyota Probox. Heavy 60–80 km/h cruising physics: feel the vibrating thin sheet metal, worn windshield wipers, and coolant radiator hiss.</p>
+            <p>An early-2000s Hokuto Workbox, old and ailing. Heavy 50–80 km/h cruising physics with worn steering and brakes: feel the vibrating thin sheet metal, worn windshield wipers, and coolant radiator hiss.</p>
           </div>
           <div class="feature-card">
             <span class="card-icon">🍜</span>
@@ -224,7 +225,7 @@
           <div class="feature-card">
             <span class="card-icon">⌨️</span>
             <h3 class="card-title">Midnight Typewriter</h3>
-            <p>Rhythmic typing mini-game on her mechanical machine (*clack-clack-ding*). Reliving honest, raw daily encounters to complete her legacy.</p>
+            <p>Each night, the day's page on her mechanical machine (*clack-clack-ding*): the first word you type decides how the day is told, and Kenji's voice carries the rest, completing her legacy.</p>
           </div>
         </div>
 
@@ -242,7 +243,7 @@
         <h2 class="section-heading">Narrative Synopsis & Character Arc</h2>
         
         <p>
-          Set in <strong>contemporary Japan</strong>, you play as Kenji (47), an administrative clerk laid off during corporate restructuring after 25 years of faithful service. Unable to pay metropolitan rent and refusing to burden his adult children with debts, he pawns his smartphone for emergency groceries and packs what remains of his life into his modest white Probox.
+          Set in <strong>contemporary Japan</strong>, you play as Kenji (47), an administrative clerk laid off during corporate restructuring after 25 years of faithful service. Unable to pay metropolitan rent and refusing to burden his adult children with debts, he pawns his smartphone for emergency groceries and packs what remains of his life into his modest white Workbox.
         </p>
 
         <div class="grid-2" style="margin-top: 1.5rem;">
@@ -297,9 +298,9 @@
 
         <div class="grid-2" style="margin-top: 1.25rem;">
           <div class="feature-card" style="border-left: 2px solid var(--frost-cyan);">
-            <h4 style="color: var(--frost-cyan); font-size: 0.95rem; margin-bottom: 0.5rem; font-family: var(--font-mono);">// THE TOYOTA PROBOX FACTOR</h4>
+            <h4 style="color: var(--frost-cyan); font-size: 0.95rem; margin-bottom: 0.5rem; font-family: var(--font-mono);">// THE COMPANY WAGON FACTOR</h4>
             <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-              In Japan, the white Probox is the quintessential symbol of the unglamorous working salaryman. Zero vanity: rear seats fold completely flat to hold cardboard sample boxes, the dashboard has an integrated pull-out table to eat noodles on the go, and the 1NZ-FE engine refuses to die. It is the only true vehicle for someone with nothing left but the highway.
+              The Hokuto Workbox is a fictional car, a homage to Japan's company wagons. In Japan, the white company wagon is the quintessential symbol of the unglamorous working salaryman. Zero vanity: rear seats fold completely flat to hold cardboard sample boxes, the dashboard has an integrated pull-out table to eat noodles on the go, and the 1.5-litre engine refuses to die. It is the only true vehicle for someone with nothing left but the highway.
             </p>
           </div>
           <div class="feature-card" style="border-left: 2px solid var(--amber-primary);">
@@ -375,7 +376,7 @@
               <h5 style="color: var(--steam-white); margin: 0.25rem 0 0.75rem;">Morning Pre-Ignition Checklist</h5>
               <div class="schematic-callout">
                 <span class="schematic-callout-code">[SYS.OIL]</span>
-                <span>1NZ-FE 1.5L Engine: Oil level inspected on dipstick</span>
+                <span>1.5L Engine: Oil level inspected on dipstick</span>
               </div>
               <div class="schematic-callout">
                 <span class="schematic-callout-code">[SYS.RAD]</span>
@@ -397,8 +398,8 @@
             <div class="stage-info">
               <span class="stage-time">11:00 AM - 18:30 PM | Transit & Contemplation</span>
               <h4>Open Secondary Roads & Ambient Silence</h4>
-              <p>Heavy inertia driving at 60–80 km/h. The Probox carries weight in uphill mountain grades; monitor the analog coolant temperature gauge closely.</p>
-              <p>Tune the analog radio knob between mountain static and regional folk/jazz broadcasts. Roadside encounters: elderly hitchhikers, broken trucks, or seasonal produce stalls.</p>
+              <p>Heavy inertia driving at 50–80 km/h. The Workbox carries weight in uphill mountain grades; monitor the analog coolant temperature gauge closely.</p>
+              <p>Once the radio is repaired, tune its analog knob between mountain static and regional folk/jazz broadcasts. Roadside encounters: elderly hitchhikers, broken trucks, or seasonal produce stalls.</p>
               <span class="badge badge-cyan">Mechanic: Heavy Inertia Driving & Temperature Control</span>
             </div>
             <div class="stage-schematic">
@@ -406,7 +407,7 @@
               <h5 style="color: var(--steam-white); margin: 0.25rem 0 0.75rem;">Highway Transit Telemetry</h5>
               <div class="schematic-callout">
                 <span class="schematic-callout-code">[SPD.CRU]</span>
-                <span>Optimal speed: 60-80 km/h (Inertia with cargo)</span>
+                <span>Optimal speed: 50-80 km/h (Inertia with cargo)</span>
               </div>
               <div class="schematic-callout">
                 <span class="schematic-callout-code">[TMP.ENG]</span>
@@ -460,8 +461,8 @@
               <span class="stage-time">23:30 PM - 03:00 AM | Midnight Introspection</span>
               <h4>Her Mechanical Typewriter & Rest</h4>
               <p>Extinguish the flame, close the rear hatch, and slide into the rear cabin wrapped in a wool blanket. Turn on the battery lantern beside her yellowed notebooks.</p>
-              <p>Rhythmic mini-game: type on her mechanical machine. Write the unembellished, honest truth of the day's encounters to the rhythm of keystrokes (*clack-clack-ding*). Fulfill her dream one page at a time before sleeping on the flat rear bed.</p>
-              <span class="badge badge-cyan">Mechanic: Diegetic Rhythm & Catharsis</span>
+              <p>The night's page: type on her mechanical machine. You type the first word of each sentence and the typewriter carries on by itself while Kenji speaks it under his breath (*clack-clack-ding*); with that word you choose how the day is told. Fulfill her dream one page at a time before sleeping on the flat rear bed.</p>
+              <span class="badge badge-cyan">Mechanic: The Night's Page & Catharsis</span>
             </div>
             <div class="stage-schematic">
               <span class="blueprint-id">CATHARSIS // 23:30 PM</span>
@@ -500,13 +501,13 @@
             <pre class="mermaid">
 flowchart TD
     subgraph PHASE_1["01. MORNING (07:30 - 11:00) — Planning & Frugality"]
-        A1["Wake up in the Probox<br/>(Defrost windshield / Wash up)"] --> A2["Resource Inspection<br/>(Engine oil, coolant, fuel level)"]
+        A1["Wake up in the Workbox<br/>(Defrost windshield / Wash up)"] --> A2["Resource Inspection<br/>(Engine oil, coolant, fuel level)"]
         A2 --> A3["Paper Road Map Route Planning<br/>(Choose secondary kokudo national route)"]
         A3 --> A4["Local Grocery Run<br/>(100¥ noodles, butane canisters, fresh eggs)"]
     end
 
     subgraph PHASE_2["02. THE ROAD (11:00 - 18:30) — Driving & Contemplation"]
-        B1["Heavy Inertia Driving (60-80 km/h)<br/>(Cargo weight, windshield rain, FM radio static)"]
+        B1["Heavy Inertia Driving (50-80 km/h)<br/>(Cargo weight, windshield rain, FM radio static)"]
         B1 --> B2{"Roadside Dilemmas"}
         B2 -->|Elderly Hitchhiker| B3["Reorganize trunk cartons<br/>(Gain companionship and rural folklore)"]
         B2 -->|Lonely Highway Stall| B4["Spend scarce coins on wild mushrooms/fish<br/>(Boosts evening broth value)"]
@@ -530,8 +531,8 @@ flowchart TD
         D2 -->|Lie: 'Everything is fine'| D4["Preserves pride,<br/>deepens existential solitude"]
         D3 --> D5["Her Mechanical Typewriter"]
         D4 --> D5
-        D5 --> D6["Rhythmic Typing (clack-clack-ding)<br/>(Writing raw daily memoir with zero embellishment)"]
-        D6 --> D7["Sleep in Probox Flat Rear Bed<br/>(One step closer to Cape Sōya)"]
+        D5 --> D6["The Night's Page (clack-clack-ding)<br/>(Choosing how the day gets told)"]
+        D6 --> D7["Sleep in Workbox Flat Rear Bed<br/>(One step closer to Cape Sōya)"]
     end
 
     PHASE_1 --> PHASE_2
@@ -548,12 +549,12 @@ flowchart TD
         <span class="section-tag">Chapter 05</span>
         <h2 class="section-heading">Driving Mechanics & The Cockpit</h2>
         <p>
-          Driving in OBSOLETO avoids racing or drifting; it focuses on weight, physical presence, and mechanical maintenance.
+          Driving in OBSOLETO avoids racing or drifting; it focuses on weight, physical presence, and mechanical maintenance. The Workbox is no race car: it is a work wagon more than twenty years old, with play in the steering, worn brakes and fuel counted by the litre. Nobody floors the accelerator or comes here to set records.
         </p>
 
         <div class="blueprint-card">
           <div class="blueprint-header">
-            <span class="blueprint-id">FIG 02 // DIEGETIC COCKPIT — TOYOTA PROBOX ANALOG INSTRUMENTATION</span>
+            <span class="blueprint-id">FIG 02 // DIEGETIC COCKPIT — HOKUTO WORKBOX ANALOG INSTRUMENTATION</span>
             <span class="badge badge-cyan">ZERO FLOATING HUD</span>
           </div>
 
@@ -609,7 +610,7 @@ flowchart TD
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Radio Tuner</span>
-              <span class="blueprint-spec-val">Manual knob tuning with mountain altitude static</span>
+              <span class="blueprint-spec-val">Dead at the start; manual knob tuning once repaired</span>
             </div>
             <div class="blueprint-spec-item">
               <span class="blueprint-spec-label">Center Cup Holder</span>
@@ -642,7 +643,7 @@ flowchart TD
               <tr>
                 <td><strong>Fuel Reserve</strong></td>
                 <td>Analog gauge with blinking amber low-fuel lamp</td>
-                <td>Stranded in countryside; requires expensive towing</td>
+                <td>Stranded in countryside; requires expensive towing or waiting for a good Samaritan</td>
                 <td>Emergency 5L jerrycan in trunk or gas station stop</td>
               </tr>
               <tr>
@@ -653,6 +654,94 @@ flowchart TD
               </tr>
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <!-- 05b. Breakdowns, Makeshift Fixes & Repairs -->
+      <section id="breakdown-mechanics" class="doc-section">
+        <span class="section-tag">Chapter 05b</span>
+        <h2 class="section-heading">The Worn-Out Car: Breakdowns, Makeshift Fixes & Repairs</h2>
+        <p>
+          Survival in OBSOLETO is realistic: no monsters, no health bars. There is a car more than twenty years old, very little money and a great many kilometres ahead. The day comes down to four verbs: buy, repair, cook and keep going.
+        </p>
+
+        <div class="grid-2">
+          <div class="feature-card">
+            <h3 class="card-title">The Starting Point</h3>
+            <p>Kenji's Workbox is the standard trim, no extras, and it begins the journey with the ailments of its age:</p>
+            <ul style="padding-left: 1.25rem; color: var(--text-muted); line-height: 1.8;">
+              <li>The door doesn't close properly.</li>
+              <li>The spare wheel is flat.</li>
+              <li>The heater doesn't work.</li>
+              <li>The radio is dead.</li>
+              <li>The steering and brakes are worn, and the driver's wiper leaves streaks.</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="card-title">The Toolbox & the To-Do Notepad</h3>
+            <p><strong>Toolbox and compartments:</strong> Kenji keeps the tape, the glue, the screws and the few tools he picks up along the way in a toolbox. The glovebox, the door pockets and the space under the seats are his other hiding places. Organising the vehicle is part of the game: what stays at hand, what goes to the back, and what gets left behind because it no longer fits.</p>
+            <p><strong>The notepad:</strong> There is no quest menu. Kenji writes what still needs doing in ballpoint: «Fix radio», «Patch for the spare», «Buy tape». Every finished repair is crossed out by hand.</p>
+            <p><strong>The glovebox papers:</strong> A wad the player leafs through one at a time: unpaid bills, receipts, and the report from the roadworthiness inspection (<em>shaken</em>) the car failed, listing everything that is wrong with it. That report serves as the fault inventory: there is no status screen, it is checked sheet by sheet.</p>
+            <p><strong>Her leaflet:</strong> A three-fold tourist leaflet his wife kept for years, with the places she wanted to visit marked by hand. Together with the old map, it gives the journey its destinations: each place is a possible detour.</p>
+            <p><strong>The dashboard is the pause:</strong> There is no pause menu. Kenji has no phone and no money: only what a basic car comes with. To check anything he has to stop, and at a standstill the player has the radio, the heater and air, the controls and the glovebox within reach; everything else lives in the glovebox: map, leaflet, bills, report and notepad.</p>
+          </div>
+        </div>
+
+        <p style="margin-top: 1.5rem;">
+          <strong>Several ways to fix the same thing.</strong> Every fault can stay broken, be patched with a makeshift fix, or be properly repaired. The player chooses how, depending on what is in the car and what he can afford:
+        </p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Fix</th>
+                <th>What it costs</th>
+                <th>How long it holds</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Tape</strong></td>
+                <td>Almost nothing; there is always a roll in the box.</td>
+                <td>Not long: rain and cold peel it off.</td>
+              </tr>
+              <tr>
+                <td><strong>Superglue</strong></td>
+                <td>A few coins at any village shop.</td>
+                <td>A little longer, until vibration cracks it.</td>
+              </tr>
+              <tr>
+                <td><strong>Screws</strong></td>
+                <td>The screws, the right tool and time.</td>
+                <td>A long time: a solid fix, if an ugly one.</td>
+              </tr>
+              <tr>
+                <td><strong>New part or workshop</strong></td>
+                <td>Several days' worth of noodle money.</td>
+                <td>It stays repaired.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid-2" style="margin-top: 1.5rem;">
+          <div class="feature-card">
+            <h3 class="card-title">Modifications to Keep Going</h3>
+            <p>The stock car is not prepared to reach the north. Some stretches of the journey require adapting it before entering them: winter tyres or chains for Hokkaido's frozen highway, or a working heater for sleeping inside once it freezes.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="card-title">Stranded on the Road</h3>
+            <p>When the car stops far from everything, there is no <em>Game Over</em> screen. The player checks the paper map, works out how far the next station is, and decides:</p>
+            <ul style="padding-left: 1.25rem; color: var(--text-muted); line-height: 1.8;">
+              <li><strong>Repair it on the spot</strong> with whatever is in the toolbox, even if it is a makeshift fix that only holds until the next village.</li>
+              <li><strong>Wait for a good Samaritan:</strong> it may take minutes or hours, and whoever stops brings a story of their own.</li>
+              <li><strong>Walk to the next station</strong> if the map says it is close.</li>
+              <li><strong>Sleep until the next day</strong> and deal with it in daylight, at the cost of that night's sales and a cold early morning.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -744,7 +833,7 @@ flowchart TD
             <text x="747" y="130" fill="#a7f3d0" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">NTT 公衆電話</text>
 
             <!-- Bottom Labels -->
-            <text x="295" y="185" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="10" text-anchor="middle">[01] Mechanical Typewriter (Rhythm Minigame)</text>
+            <text x="295" y="185" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="10" text-anchor="middle">[01] Mechanical Typewriter (The Night's Page)</text>
             <text x="575" y="185" fill="#f59e0b" font-family="'JetBrains Mono', monospace" font-size="10" text-anchor="middle">[02] 35mm Roll (24 Frames)</text>
             <text x="725" y="185" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="10" text-anchor="middle">[03] NTT Coin Payphone</text>
           </svg>
@@ -770,12 +859,19 @@ flowchart TD
         </div>
 
         <div class="feature-card" style="margin-top: 1.5rem;">
-          <h3 class="card-title">Diegetic Typing Rhythm Mechanic</h3>
+          <h3 class="card-title">The Night's Page</h3>
+          <p>
+            Neither a typing test nor a rhythm game: each night Kenji writes <strong>one short page, five to eight lines</strong>, built from what actually happened that day.
+          </p>
           <ul style="padding-left: 1.25rem; color: var(--text-muted); line-height: 1.8; margin-top: 0.75rem;">
-            <li>Key phrases from customer encounters appear as rhythmic beats across the paper sheet.</li>
-            <li>Pressing keys to the beat produces the tactile strike of lead against the platen roller (*clack-clack-clack*) alongside ambient piano music.</li>
-            <li>Hitting the right margin rings the bell (*ding!*); push carriage return (*shhh-clack*) to feed a new line.</li>
-            <li>Repeated timing errors tangle the typebars; manually unjam them before continuing.</li>
+            <li><strong>The first word is the choice.</strong> Every sentence waits for its first word. The player types it and the typewriter writes the rest by itself. At two or three points on the page there is more than one possible opening, each starting with a different word («Today…», «I lied…», «My dear…»): choosing means starting to type one of them.</li>
+            <li><strong>Three ways of telling the same day:</strong> the raw one, unadorned; the softened one, the way he would tell it to his son; and the one that speaks to her. Kenji's promise is to write the truth; whether he keeps it is up to the player, and the final manuscript shows it.</li>
+            <li><strong>Kenji's voice.</strong> While the typewriter writes, Kenji speaks the sentence under his breath and each letter lands on the paper as he says it. His tone changes with the thread chosen.</li>
+            <li>Every letter strikes like lead against the platen roller (*clack-clack-clack*). The player may accompany the voice by tapping any key, with no score and no penalty.</li>
+            <li>Hitting the right margin rings the bell (*ding!*); push carriage return (*shhh-clack*) to feed a new line. It is the only mandatory beat.</li>
+            <li>Fumbling the first word tangles the typebars; manually unjam them before continuing. A jam never interrupts the voice.</li>
+            <li>On a controller, the first word is picked with the stick. At the foot of the page there is one blank, optional line where the player can write, in their own words, how they feel.</li>
+            <li>On reaching Cape Sōya, every page of the journey is gathered into a manuscript the player can keep: the book of their own crossing.</li>
           </ul>
         </div>
       </section>
@@ -783,7 +879,7 @@ flowchart TD
       <!-- 08. Spatial Inventory Management -->
       <section id="inventory-management" class="doc-section">
         <span class="section-tag">Chapter 08</span>
-        <h2 class="section-heading">Spatial Inventory Management (Probox Trunk Tetris)</h2>
+        <h2 class="section-heading">Spatial Inventory Management (Workbox Trunk Tetris)</h2>
         <p>
           The rear floor folds 100% flat, but physical volume remains strictly limited:
         </p>
@@ -796,6 +892,7 @@ flowchart TD
               <li>Ceramic urn & framed portrait are fixed on the copilot seat.</li>
               <li>24-cup noodle cartons take 4 slots each.</li>
               <li>Spare 5L gas can and butane tank compete for ventilated floor corners.</li>
+              <li>The toolbox (tape, superglue, screws, a few tools) and the spare wheel, flat when the journey begins, take up room too.</li>
             </ul>
           </div>
           <div class="feature-card">
@@ -880,7 +977,7 @@ flowchart TD
 
         <div class="quote-box" style="margin-top: 2rem;">
           <p class="quote-text">
-            «At Cape Sōya, the road ends where gray northern waves break against the sea wall. Kenji sets his stove on the hood and prepares two steaming noodle cups: one for himself, and one set beside her ceramic urn. Inside the Probox, illuminated by battery light, he types the final pages of her manuscript. At sunrise, he scatters her ashes to the polar wind. Both promises have been fulfilled.»
+            «At Cape Sōya, the road ends where gray northern waves break against the sea wall. Kenji sets his stove on the hood and prepares two steaming noodle cups: one for himself, and one set beside her ceramic urn. Inside the Workbox, illuminated by battery light, he types the final pages of her manuscript. At sunrise, he scatters her ashes to the polar wind. Both promises have been fulfilled.»
           </p>
           <span class="quote-author">— The Ending of OBSOLETO</span>
         </div>
@@ -897,7 +994,7 @@ flowchart TD
           </div>
           <div class="feature-card">
             <h3 class="card-title">🎧 Diegetic Foley Audio (50% of Immersion)</h3>
-            <p>Raindrops pelting thin roof sheet metal, worn windshield wipers squeaking, gas flame hiss, typewriter clack-ding, and subtle lo-fi acoustic folk on tape.</p>
+            <p>Raindrops pelting thin roof sheet metal, worn windshield wipers squeaking, gas flame hiss, typewriter clack-ding, and subtle lo-fi acoustic folk on tape. Kenji's voice accompanies what he writes each night; the game's voices are AI-generated and disclosed as such, over text written by the author.</p>
           </div>
         </div>
       </section>
@@ -922,7 +1019,7 @@ flowchart TD
               </tr>
               <tr>
                 <td>Expensive voice acting & cinematic motion capture</td>
-                <td><strong>Environmental storytelling & diegetic text</strong>. Foley sound design conveys emotion without voice talent.</td>
+                <td><strong>AI-generated voices, disclosed as such</strong>, over text written by the author. Environmental storytelling and foley sound design do the rest.</td>
               </tr>
               <tr>
                 <td>Complex 3D character rigs</td>
@@ -954,7 +1051,7 @@ flowchart TD
           <div class="feature-card">
             <span class="badge badge-amber">Weeks 9 to 12</span>
             <h3 class="card-title" style="margin-top: 0.5rem;">Phase 3: The Typewriter & Map</h3>
-            <p>Diegetic rhythmic typewriter with key jam mechanic. 2D paper highway map with node selection and route tracking.</p>
+            <p>The night's page on the typewriter: first-word choice, self-typing with voice, and key jam mechanic. 2D paper highway map with node selection and route tracking.</p>
           </div>
 
           <div class="feature-card">

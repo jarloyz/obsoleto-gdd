@@ -15,7 +15,7 @@ I took that to heart. I spent the last few weeks structuring the mechanics, the 
 ---
 
 ### High Concept & Elevator Pitch
-Set in **contemporary Japan**, you play as Kenji (47), an administrative salaryman laid off during a corporate restructuring after 25 years of loyal service — replaced by a fresh graduate who earns a third of his salary through automated office tools. Evicted from his metropolitan apartment and fiercely refusing to burden his adult children, he pawns his smartphone for emergency groceries and packs what remains into his austere **1998 Toyota Probox** — the quintessential utilitarian Japanese company wagon with rear seats that fold completely flat.
+Set in **contemporary Japan**, you play as Kenji (47), an administrative salaryman laid off during a corporate restructuring after 25 years of loyal service — replaced by a fresh graduate who earns a third of his salary through automated office tools. Evicted from his metropolitan apartment and fiercely refusing to burden his adult children, he pawns his smartphone for emergency groceries and packs what remains into his austere **early-2000s Hokuto Workbox** — a fictional homage to the quintessential utilitarian Japanese company wagon, with rear seats that fold completely flat.
 
 In the back, he carries:
 - His late wife's ceramic urn and her framed portrait taped to the air vents.
@@ -24,7 +24,7 @@ In the back, he carries:
 - A folded paper road map bought at a gas station.
 - **Her mechanical typewriter:** she dreamed of being a published novelist, a promise he broke under 25 years of unpaid overtime.
 
-Deemed "obsolete" by modern corporate society, Kenji resolves to fulfill those promises: drive north all the way to Cape Sōya. To fund fuel without digital payment apps, he opens his Probox rear hatch each evening to sell customized instant noodles to night shift workers; from green NTT coin payphones, he faces the agonizing choice to tell his son the truth or pretend "everything is great"; and every midnight, he types out the raw, unembellished truth of his journey on her machine.
+Deemed "obsolete" by modern corporate society, Kenji resolves to fulfill those promises: drive north all the way to Cape Sōya. To fund fuel without digital payment apps, he opens his Workbox rear hatch each evening to sell customized instant noodles to night shift workers; from green NTT coin payphones, he faces the agonizing choice to tell his son the truth or pretend "everything is great"; and every midnight, he types out the raw, unembellished truth of his journey on her machine.
 
 ---
 

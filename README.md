@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](https://opensource.org/licenses/MIT)
 [![Status: Concept & GDD](https://img.shields.io/badge/Status-GDD%20v1.0-blue)](GDD.md)
 
-> *"Tienes 47 años, un coche viejo de los 90, fideos instantáneos en la cajuela y las cenizas de tu esposa en el asiento del copiloto."*
+> *"Tienes 47 años, un coche viejo de principios de los 2000, fideos instantáneos en la cajuela y las cenizas de tu esposa en el asiento del copiloto."*
 
 ---
 
@@ -43,7 +43,7 @@ https://<tu-usuario>.github.io/obsolette/
 * **[`GDD.md`](file:///home/jarloyz/estudio/obsolette/GDD.md):** Documento formal de diseño de videojuego en **Español** con tablas, diagramas y especificaciones técnicas.
 * **[`GDD_EN.md`](file:///home/jarloyz/estudio/obsolette/GDD_EN.md):** Complete Game Design Document in **English**, formatted and optimized for international developers, Reddit, publishers, and communities.
 * **`assets/`:** Arte conceptual y capturas visuales de la atmósfera del juego:
-  * `cover.jpg`: El Toyota Probox en una curva de montaña al atardecer con la cajuela abierta y la tetera humeante.
+  * `cover.jpg`: El Hokuto Workbox en una curva de montaña al atardecer con la cajuela abierta y la tetera humeante.
   * `cockpit.jpg`: Vista en primera persona de la cabina de conducción bajo la lluvia nocturna con el retrato en el tablero.
   * `typewriter.jpg`: La cabina trasera convertida en estación creativa nocturna con la máquina de escribir mecánica de su esposa.
 

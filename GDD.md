@@ -15,7 +15,7 @@
 * **Modelo de Negocio:** Compra única premium (10 - 15 USD), sin microtransacciones ni DLC invasivos.
 
 ### Elevator Pitch
-Ambientado en el **Japón contemporáneo**, encarnas a Kenji (47 años), un asalariado administrativo despedido en una reestructuración corporativa tras 25 años de servicio —reemplazado por un recién graduado que cobra un tercio de su sueldo gracias a la automatización digital—. Expulsado del sistema y sin poder pagar el alquiler de la metrópoli, Kenji vende su smartphone para comprar comida básica y empaca lo poco que le queda en su modesto **Toyota Probox de 1998**: el clásico y austero vehículo familiar de los oficinistas japoneses.
+Ambientado en el **Japón contemporáneo**, encarnas a Kenji (47 años), un asalariado administrativo despedido en una reestructuración corporativa tras 25 años de servicio —reemplazado por un recién graduado que cobra un tercio de su sueldo gracias a la automatización digital—. Expulsado del sistema y sin poder pagar el alquiler de la metrópoli, Kenji vende su smartphone para comprar comida básica y empaca lo poco que le queda en su modesto **Hokuto Workbox de principios de los 2000**: el clásico y austero vehículo familiar de los oficinistas japoneses.
 
 En la cajuela guarda una libreta arrugada con el número de su hijo, una vieja cámara analógica de rollo de 35mm (que compró con su esposa para unas vacaciones que nunca llegaron), un mapa de carreteras comprado en una gasolinera y **la máquina de escribir mecánica de ella**, quien soñó toda su vida con ser escritora. 
 
@@ -27,12 +27,12 @@ Con las cenizas y el retrato de su esposa en el tablero, Kenji toma la última f
 
 ### Contexto Contemporáneo: 25 Años de Rutina Invisible
 * **El Protagonista:** Kenji (47 años). Durante un cuarto de siglo fue un oficinista administrativo leal, puntual e invisible.
-* **El Vehículo Real del Asalariado:** Un **Toyota Probox (プロボックス) de 1998** (o *Corolla Fielder* de 1.5L). En Japón, el Probox blanco con parachoques de plástico gris sin pintar es el símbolo por antonomasia del *sararīman* explotado: un coche compacto de apenas 4.2 metros, indestructible, de bajo consumo y con asientos traseros abatibles que quedan 100% planos (diseñados para transportar cajas de archivo o dormir siestas rápidas de 20 minutos). No es una van grande occidental que jamás cabría en los callejones japoneses, sino la herramienta austera de trabajo que Kenji compró cuando sus hijos eran pequeños. Huele a té verde frío, aire acondicionado añejo y carpetas de balance.
+* **El Vehículo Real del Asalariado:** Un **Hokuto Workbox de principios de los 2000** en su versión estándar: motor de gasolina, tracción delantera y caja automática de 4 marchas. Es un coche ficticio, un homenaje a las vagonetas de empresa japonesas de esa época. En Japón, la vagoneta blanca con parachoques de plástico gris sin pintar es el símbolo por antonomasia del *sararīman* explotado: un coche compacto de apenas 4.2 metros, indestructible, de bajo consumo y con asientos traseros abatibles que quedan 100% planos (diseñados para transportar cajas de archivo o dormir siestas rápidas de 20 minutos). No es una van grande occidental que jamás cabría en los callejones japoneses, sino la herramienta austera de trabajo que Kenji compró cuando sus hijos eran pequeños. Huele a té verde frío, aire acondicionado añejo y carpetas de balance.
 * **La Sentencia de la Era Digital:** *«Lo sabes perfectamente: un recién graduado cobra tres veces menos que tú, maneja software que tú tardas días en entender y no tiene la vista cansada. Para los algoritmos y la gerencia moderna, eres solo un costo operativo obsoleto.»*
 * **El Aislamiento Forzado:** Sin dinero para pagar el alquiler de Tokio y negándose con orgullo silencioso a ser una carga para sus hijos adultos —quienes luchan con sus propias hipotecas y deudas—, Kenji entrega las llaves de su minúsculo piso. **Vende su smartphone en una casa de empeño** para comprar las últimas cajas de fideos, gas y garrafas de agua. En el bolsillo solo le queda una libreta de papel arrugada donde anotó a bolígrafo el número de teléfono fijo de su hijo.
 
 ### El Momento de Empacar: Los Cuatro Objetos de la Memoria
-En el maletero del Probox solo caben los fragmentos de una vida:
+En el maletero del Workbox solo caben los fragmentos de una vida:
 1. **La Urna y el Retrato:** Las cenizas de su esposa en una urna de cerámica envuelta en tela de seda en el asiento del copiloto, y su foto sujeta con cinta adhesiva al salpicadero.
 2. **El Mapa de Carreteras de Papel:** Comprado en una gasolinera rural de paso. Sin GPS ni datos móviles, el mapa doblado en cuatro sobre el volante es su única guía entre carreteras nacionales secundarias (*kokudō*).
 3. **Las Vacaciones Que Nunca Llegaron (Cámara analógica 35mm):** Una cámara mecánica que compraron juntos hace 15 años entre risas como «el primer preparativo para las vacaciones familiares por carretera» que él postergó cada verano jurando: *«El próximo año sí iremos al norte, te lo prometo»*. Ese año nunca llegó; se esfumó entre 25 años de horas extra no pagadas, balances de oficina y el diagnóstico médico. Le quedan exactamente 24 fotos en el carrete: ahora, con sus cenizas en el copiloto, ese viaje postergado finalmente se cumple kilómetro a kilómetro hasta el Cabo Sōya. Cada disparo se revelará en los créditos finales.
@@ -92,7 +92,7 @@ Este juego no está diseñado para los puristas del género, sino para los hones
 2. **El Bucle Tripartito de Ritmos:**
    * *La Carretera:* Hipnótica, lenta, física pesada, paisajes con lluvia y radio de casete.
    * *El Puesto (Cajuela):* Ágil, táctico, vapor humeante, pedidos a contrarreloj y micro-historias.
-   * *La Noche:* Íntima, silenciosa, minijuego de ritmo con la máquina de escribir y descanso reparador.
+   * *La Noche:* Íntima, silenciosa, la página del día en la máquina de escribir y descanso reparador.
 3. **Diegesis Absoluta:** Casi no hay HUD flotante. El combustible se mira en la aguja del tablero; la salud del motor, en el termómetro analógico y el sonido del radiador; el dinero, en el conteo de monedas en el portavasos; el mapa, en una hoja de carreteras doblada sobre el volante.
 
 ---
@@ -104,13 +104,13 @@ Cada ciclo en el juego representa una jornada de 24 horas dividida en 4 fases or
 ```mermaid
 flowchart TD
     subgraph F1["01. MAÑANA (07:30 - 11:00) — Preparación & Sobriedad"]
-        A1["Despertar en el Probox<br/>(Desempañar cristales / Aseo)"] --> A2["Revisión Mecánica<br/>(Aceite, agua de radiador, gasolina)"]
+        A1["Despertar en el Workbox<br/>(Desempañar cristales / Aseo)"] --> A2["Revisión Mecánica<br/>(Aceite, agua de radiador, gasolina)"]
         A2 --> A3["Planificación en Mapa de Papel<br/>(Trazar ruta secundaria kokudo)"]
         A3 --> A4["Compra en Colmado Rural<br/>(Fideos de 100¥, gas butano, raciones)"]
     end
 
     subgraph F2["02. LA RUTA (11:00 - 18:30) — Conducción & Dilemas"]
-        B1["Conducción Contemplativa (60-80 km/h)<br/>(Inercia por carga, radio FM / casetes)"]
+        B1["Conducción Contemplativa (50-80 km/h)<br/>(Inercia por carga, radio FM / casetes)"]
         B1 --> B2{"Dilemas del Camino"}
         B2 -->|Autoestopista anciano| B3["Reorganizar cajas del maletero<br/>(Compañía y anécdota rural)"]
         B2 -->|Puesto rústico de carretera| B4["Gastar últimas monedas en setas/pescado<br/>(Mejora el caldo nocturno)"]
@@ -134,8 +134,8 @@ flowchart TD
         D2 -->|Mentir 'Todo va bien'| D4["Orgullo intacto,<br/>pero profunda soledad"]
         D3 --> D5["La Máquina de Escribir de Ella"]
         D4 --> D5
-        D5 --> D6["Tecleo Rítmico (clack-clack-ding)<br/>(Relatar la jornada cruda sin adornos)"]
-        D6 --> D7["Descanso en el Probox<br/>(Un día más cerca de Cabo Sōya)"]
+        D5 --> D6["La Página de la Noche (clack-clack-ding)<br/>(Elegir cómo se cuenta la jornada)"]
+        D6 --> D7["Descanso en el Workbox<br/>(Un día más cerca de Cabo Sōya)"]
     end
 
     F1 --> F2
@@ -147,21 +147,21 @@ flowchart TD
 | Fase | Horario Diegético | Mecánicas Activas | Estado Emocional del Jugador |
 |---|---|---|---|
 | **Mañana** | 07:30 – 11:00 | Desempañar cristales, revisar mapa de ruta, visitar colmado/gasolinera local para insumos. | Planificación, cautela, sobriedad. |
-| **Ruta** | 11:00 – 18:30 | Conducción con inercia, control de marchas, radio FM con estática, eventos aleatorios en arcén. | Contemplación zen, alivio, disfrute del paisaje. |
+| **Ruta** | 11:00 – 18:30 | Conducción con inercia, dirección y frenos gastados, radio con estática (cuando funciona), averías y eventos en el arcén. | Contemplación zen, alivio, disfrute del paisaje. |
 | **Puesto** | 19:00 – 23:00 | Minijuego de cocina rápida, personalización de caldos, escucha de diálogos y anécdotas de clientes. | Tensión controlada, destreza manual, conexión social. |
-| **Noche** | 23:30 – 03:00 | Redacción rítmica en máquina de escribir, gestión del calor interior, lectura de cartas, descanso. | Melancolía cálida, catarsis, introspección. |
+| **Noche** | 23:30 – 03:00 | Página de la noche en la máquina de escribir (elegir cómo se cuenta el día), gestión del calor interior, lectura de cartas, descanso. | Melancolía cálida, catarsis, introspección. |
 
 ---
 
 ## 5. Sistemas y Mecánicas Detalladas
 
 ### 5.1 La Conducción (La Ruta & Micro-Decisiones del Camino)
-* **Física del Vehículo:** No es un arcade de carreras. Se maneja a velocidades moderadas (50 a 80 km/h) en una transmisión manual o automática simple. El Probox tiene peso real: se siente pesado en subidas con la cajuela cargada y patina ligeramente con aguanieve.
+* **Física del Vehículo:** No es un arcade de carreras y el Workbox no es un coche de carreras: es un coche de trabajo con más de veinte años, la dirección con holgura, los frenos gastados y la gasolina contada. Se maneja a velocidades moderadas (50 a 80 km/h) con una caja automática de 4 marchas. Aquí nadie pisa el acelerador a fondo ni viene a romper marcas: hacerlo solo quema la gasolina que no hay y calienta el motor. El Workbox tiene peso real: se siente pesado en subidas con la cajuela cargada y patina ligeramente con aguanieve.
 * **Variables del Auto:**
-  * *Combustible:* Aguja analógica con testigo de reserva. Quedarse sin gasolina en carretera abierta obliga a pagar remolque costoso o esperar a un buen samaritano.
+  * *Combustible:* Aguja analógica con testigo de reserva. Quedarse sin gasolina en carretera abierta obliga a pagar remolque costoso o esperar a un buen samaritano (ver *Varado en la Carretera*, 5.6).
   * *Temperatura de Motor:* En puertos de montaña empinados o si el radiador tiene fugas, la aguja sube al rojo. Si no se detiene a tiempo para ventilar, el motor echa humo blanco y sufre daño permanente.
   * *Limpiaparabrisas:* Tienen dos velocidades. El cepillo del lado derecho puede estar desgastado y dejar marcas, entorpeciendo la visibilidad con lluvia nocturna hasta que se compre un repuesto.
-  * *Radio / Casete:* Permite cambiar entre 3 frecuencias con estática variable según la región, o insertar cintas de casete encontradas o compradas con temas lo-fi, jazz melancólico y folk japonés.
+  * *Radio / Casete:* Al empezar el viaje la radio no funciona (ver 5.6). Una vez reparada, permite cambiar entre 3 frecuencias con estática variable según la región, o insertar cintas de casete encontradas o compradas con temas lo-fi, jazz melancólico y folk japonés.
 * **Micro-Decisiones y Curiosidad en Ruta:**
   * *¿Le darás el rait a ese anciano que camina solo por el arcén de la carretera bajo la llovizna?* Ganarás su compañía y una anécdota entrañable sobre el Japón rural que ya no existe, pero tendrás que reacomodar las cajas del maletero al piso para hacerle espacio.
   * *¿Te detendrás a comprar en ese puesto solitario en medio de la autopista?* Gastar tus últimas monedas contadas en setas silvestres o pescado seco puede dejarte al borde de no tener para gasolina, pero eleva el sabor del caldo nocturno.
@@ -185,22 +185,32 @@ Al llegar a un apeadero, plaza de pueblo o estación de tren, el jugador presion
 ### 5.3 La Estación Creativa (Escribir la Verdad sin Adornos)
 Cuando se apaga el hornillo y se baja la compuerta de la cajuela, Kenji pasa a la cabina trasera con el candil a pilas. Sobre una tabla de madera descansa la vieja máquina de escribir mecánica de su difunta esposa, rodeada de sus cuadernos de notas con letra apretada y páginas amarillentas.
 * **Escribir sin Ficción, Solo la Verdad:** Kenji no es un novelista profesional, no sabe inventar tramas fantasiosas ni figuras retóricas complejas. Es simplemente un hombre común rememorando su día a día: el frío del volante por la mañana, el crujido de las hojas bajo las llantas, las tres monedas dejadas por el camionero, el dolor sordo de espalda y el silencio al colgar la cabina telefónica. **Escribe su historia cruda, honesta y sin adornos.** Ya que su esposa no está para escribir su libro, él cumplirá su sueño regalándole al mundo la crónica viva del viaje que nunca pudieron hacer juntos.
-* **Mecánica Rítmica:**
-  * Las frases de su memoria cotidiana flotan como compases rítmicos sobre el papel.
-  * El jugador presiona las teclas al compás de una melodía sutil de piano y lluvia.
-  * Cada pulsación reproduce el sonido metálico y seco del tipo de plomo chocando contra el rodillo: *clack-clack-clack*.
-  * Al llegar al final de la línea, suena la clásica campanilla (*¡ding!*), y el jugador debe pulsar `[Enter]` para accionar la palanca de retorno (*shhh-clack*).
-  * Si se falla el ritmo consecutivamente, los tipos mecánicos de plomo se cruzan y se atascan físicamente; el jugador debe desatorarlos manualmente con el ratón o stick.
+* **La Página de la Noche:**
+  * Cada noche Kenji escribe una página corta, de cinco a ocho renglones, hecha con lo que de verdad pasó ese día: lo que reparó, lo que dejó roto, a quién conoció, si llamó o no a su hijo.
+  * **La primera palabra es la decisión.** Cada oración espera su primera palabra. El jugador la teclea y, al terminarla, la máquina escribe sola el resto. En dos o tres momentos de la página hay más de un arranque posible, cada uno con una palabra distinta (*«Hoy…»*, *«Mentí…»*, *«Querida…»*): elegir es empezar a teclear una de ellas.
+  * **Tres maneras de contar el mismo día.** Los arranques siguen tres líneas que recorren todo el viaje:
+    * *La cruda:* lo que pasó, sin adornos.
+    * *La que suaviza:* lo mismo, contado como se lo contaría a su hijo.
+    * *La que le habla a ella:* el día contado a su esposa.
+  * La promesa de Kenji es escribir la verdad; cumplirla o no queda en manos del jugador. El juego recuerda qué línea sigue cada noche, y el manuscrito final lo refleja.
+  * **La voz de Kenji.** Mientras la máquina escribe, Kenji dice la frase en voz baja y cada letra cae sobre el papel cuando él la pronuncia. El tono cambia con la línea elegida.
+  * Cada letra reproduce el sonido metálico y seco del tipo de plomo chocando contra el rodillo: *clack-clack-clack*. El jugador puede acompañar a la voz pulsando cualquier tecla, sin puntuación ni castigo.
+  * Al llegar al final de la línea, suena la clásica campanilla (*¡ding!*), y el jugador debe pulsar `[Enter]` para accionar la palanca de retorno (*shhh-clack*). Es el único compás obligatorio.
+  * Si el jugador tropieza al teclear la primera palabra, los tipos mecánicos de plomo se cruzan y se atascan físicamente, y debe desatorarlos manualmente con el ratón o stick. Un atasco nunca interrumpe la voz.
+  * Con mando, la primera palabra se elige con la palanca y se confirma con un botón.
+  * Al pie de la página queda un renglón en blanco, opcional, para que el jugador escriba con sus propias palabras cómo se siente.
 * **El Destino de las Páginas:**
+  * Al llegar al Cabo Sōya, todas las páginas del viaje se reúnen en un manuscrito que el jugador puede guardar: el libro de su propia travesía.
   * Al juntar cuartillas completas, se pueden enviar por correo postal en las oficinas de los pueblos hacia pequeños certámenes o publicaciones locales firmadas bajo el nombre de ella.
   * Respuestas realistas llegan días después a apartados postales: desde rechazos amables hasta pequeños pagos simbólicos de colaboración que permiten cambiar un filtro de aceite o comprar gas butano.
 
-### 5.4 Gestión de Espacio (Tetris en la Cajuela del Probox)
-El maletero del Toyota Probox tiene piso plano al abatir los asientos traseros, pero el espacio sigue siendo rigurosamente limitado:
+### 5.4 Gestión de Espacio (Tetris en la Cajuela del Workbox)
+El maletero del Hokuto Workbox tiene piso plano al abatir los asientos traseros, pero el espacio sigue siendo rigurosamente limitado:
 * El saco de dormir ocupa 6 casillas.
 * La urna y el portarretratos siempre ocupan el asiento delantero (no removibles).
 * Las cajas de 24 vasos de fideos ocupan 4 casillas cada una.
 * El tanque de gas y el bidón de 5L de reserva de gasolina compiten por el espacio ventilado.
+* La caja de herramientas y la rueda de repuesto también ocupan su sitio (ver 5.6): lo que queda enterrado bajo las cajas de fideos no está a mano cuando hace falta.
 * **Dilema del Pasajero:** Si Kenji acepta llevar a un autoestopista para ganar dinero extra o escuchar una historia, debe reorganizar el maletero para liberar el asiento trasero, sacrificando la posibilidad de llevar provisiones extra.
 
 ### 5.5 Las Cabinas Telefónicas NTT & La Cámara de 35mm
@@ -214,6 +224,36 @@ Dos mecánicas adicionales ancladas en objetos físicos:
   * Solo quedan **24 fotografías en el carrete** para todo el viaje.
   * El jugador puede asomarse por el visor óptico analógico para retratar paisajes, amaneceres, clientes memorables o el coche frente a un mirador.
   * Estas 24 fotos tomadas por el jugador son reveladas durante los créditos finales al llegar a Cabo Sōya, convirtiéndose en el álbum fotográfico real de la travesía.
+
+### 5.6 El Coche Gastado: Averías, Chapuzas y Reparaciones
+La supervivencia de Obsoleto es realista: no hay monstruos ni barras de vida. Hay un coche con más de veinte años, poco dinero y muchos kilómetros por delante. El día se resume en cuatro verbos: comprar, reparar, cocinar y seguir adelante.
+
+* **El Punto de Partida:** El Workbox de Kenji es la versión estándar, sin extras, y llega al viaje con los achaques de su edad:
+  * La puerta no cierra bien.
+  * La rueda de repuesto está pinchada.
+  * La calefacción no funciona.
+  * La radio está muerta.
+  * La dirección y los frenos están gastados, y la escobilla del conductor deja marcas.
+* **Varias Maneras de Arreglar lo Mismo:** Cada avería puede quedarse rota, apañarse con una chapuza o repararse de verdad. El jugador elige con qué, según lo que lleve encima y lo que pueda pagar:
+
+| Arreglo | Qué cuesta | Cuánto aguanta |
+|---|---|---|
+| **Cinta adhesiva** | Casi nada; siempre hay un rollo en la caja. | Poco: la lluvia y el frío la despegan. |
+| **Pegamento instantáneo** | Unas monedas en cualquier colmado. | Algo más, hasta que la vibración lo quiebra. |
+| **Tornillos** | Los tornillos, la herramienta adecuada y tiempo. | Mucho: es un arreglo firme, aunque feo. |
+| **Pieza nueva o taller** | El dinero de varios días de fideos. | Queda reparado. |
+
+* **La Caja de Herramientas y los Compartimentos:** Kenji lleva una caja de herramientas donde guarda la cinta, el pegamento, los tornillos y las pocas herramientas que va consiguiendo. El coche tiene además sus rincones para guardar cosas: la guantera, los bolsillos de las puertas, el hueco bajo los asientos. Organizar el vehículo es parte del juego: qué va a mano, qué va al fondo y qué se queda fuera porque ya no cabe (ver 5.4).
+* **El Bloc de Pendientes:** No hay menú de misiones. Kenji apunta a bolígrafo lo que falta por hacer en un bloc de notas: *«Reparar radio»*, *«Parche para el repuesto»*, *«Comprar cinta»*. El jugador lo abre para saber qué tiene pendiente, y cada arreglo terminado se tacha a mano.
+* **Los Papeles de la Guantera:** Kenji guarda un fajo de papeles que el jugador pasa uno a uno: facturas sin pagar, recibos y el informe de la inspección técnica (*shaken*) que el coche no pasó, con la lista de todo lo que está dañado. Ese informe hace de inventario de averías: no hay pantalla de estado, se revisa hoja por hoja. Los papeles dicen lo que está mal; el bloc, lo que Kenji piensa hacer al respecto.
+* **El Tríptico de Ella:** Entre los papeles va un folleto turístico de tres caras que su esposa guardó durante años, con los lugares que quería visitar marcados a mano. Junto al mapa viejo de carreteras, es lo que da destinos al viaje: cada lugar del tríptico es un desvío posible, y Kenji decide cuáles alcanza a cumplir.
+* **El Tablero es la Pausa:** No hay menú de pausa. Kenji no tiene teléfono ni dinero: solo tiene lo básico de un coche. Para revisar algo hay que detenerse, y con el coche parado el jugador tiene a mano lo que hay en el tablero: la radio, la calefacción y el aire, los mandos y la guantera. En la guantera va todo lo demás: el mapa, el tríptico, las facturas, el informe de la inspección y el bloc.
+* **Modificaciones para Seguir Avanzando:** El coche de serie no está preparado para llegar al norte. Algunos tramos del viaje piden adaptarlo antes de entrar en ellos: neumáticos de invierno o cadenas para la carretera helada de Hokkaido, o una calefacción que funcione para dormir dentro cuando ya hiela.
+* **Varado en la Carretera:** Cuando el coche se detiene lejos de todo, no hay pantalla de *Game Over*. El jugador mira el mapa de papel, calcula cuánto falta para la siguiente estación y decide:
+  * *Reparar ahí mismo* con lo que haya en la caja de herramientas, aunque sea una chapuza que aguante hasta el próximo pueblo.
+  * *Esperar a un buen samaritano:* puede tardar minutos u horas, y quien se detiene trae su propia historia.
+  * *Caminar hasta la siguiente estación* si el mapa dice que está cerca.
+  * *Dormir hasta el otro día* y resolverlo con luz, a costa de la venta de esa noche y de una madrugada fría.
 
 ---
 
@@ -277,6 +317,7 @@ Al amanecer, cuando el sol pálido asoma sobre las olas del mar del norte, Kenji
   * Gotas de lluvia que resbalan en tiempo real sobre los cristales del coche.
 * **Sonido & Música (El 50% de la Inmersión):**
   * *Efectos Diegéticos:* El goteo de la lluvia en el techo de chapa, el sonido apagado del limpiaparabrisas (*chwic-chwic*), el chisporroteo del quemador de gas, el chasquido seco de la máquina de escribir (*clack-ding*).
+  * *Voces:* La voz de Kenji acompaña lo que escribe cada noche. Las voces del juego están generadas con inteligencia artificial y así se declara; el texto lo escribe el autor.
   * *Banda Sonora:* Pistas suaves de guitarra acústica solitaria, piano melancólico y jazz lo-fi analógico que entran de forma sutil en momentos de soledad en carretera o al atardecer.
 
 ---
@@ -286,7 +327,7 @@ Al amanecer, cuando el sol pálido asoma sobre las olas del mar del norte, Kenji
 | Reto Típico en Desarrollo | Solución Pragmática en OBSOLETO |
 |---|---|
 | Mapear un país o mundo abierto completo | **Grafo de Nodos + Tramos Modulares 3D**. Solo se modelan ~20 tramos de carretera reutilizables y nodos estáticos. |
-| Costo de actores de voz y cinemáticas | **Narrativa ambiental y texto diegético**. Sonidos y animaciones simples transmiten emoción sin doblaje costoso. |
+| Costo de actores de voz y cinemáticas | **Voces generadas con IA, declaradas como tales**, sobre texto escrito por el autor. Narrativa ambiental, sonidos y animaciones simples hacen el resto, sin cinemáticas costosas. |
 | Modelado complejo de personajes | **Modelos low-poly con animaciones cinemáticas mínimas**. Rostros sugeridos con iluminación y retratos 2D ilustrados en los diálogos. |
 | Simulación compleja de cocina | **Micro-juegos precisos basados en timing y controles simples** (fáciles de programar y muy satisfactorios). |
 
@@ -301,7 +342,7 @@ Al amanecer, cuando el sol pálido asoma sobre las olas del mar del norte, Kenji
   * Cámara fija de cajuela abierta, hornillo funcional, minijuego de hervido y topping.
   * Sistema básico de monedas en portavasos y cliente con diálogo sencillo.
 * **Fase 3: La Máquina de Escribir y el Mapa (Semanas 9-12):**
-  * Minijuego rítmico con retroalimentación sonora para la máquina de escribir.
+  * La página de la noche en la máquina de escribir: elección por primera palabra, escritura automática y voz.
   * Interfaz de mapa de carreteras 2D con selección de nodos.
 * **Fase 4: Pulido Vertical Slice (Semanas 13-16):**
   * Unión de las 3 fases en un ciclo diario completo (1 pueblo, 1 ruta, 1 noche).
